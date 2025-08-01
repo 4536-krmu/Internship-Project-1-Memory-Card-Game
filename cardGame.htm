@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="cardGame.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>Memory Card Game</h1>
+    <div class="controls">
+      <button id="new-game">New Game</button>
+      <div class="info">
+        <p>Moves: <span id="move-count">0</span></p>
+        <p>Time: <span id="timer">0s</span></p>
+      </div>
+    </div>
+    <div class="grid" id="card-grid"></div>
+    <div class="message" id="message"></div>
+  </div>
+  <script src="cardGame.js"></script>
+</body>
+</html>
